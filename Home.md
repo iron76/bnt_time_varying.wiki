@@ -4,9 +4,9 @@ The drake urdf parser creates a model which can be easily visualised, even if th
 
     % this code should work by defining the following quantities
     % 
-    % urdf_file : a string containing the urdf of file describing the robot to be visualised
-    % t         : the current time, not really important here (i.e. t = 0)
-    % q         : the position of the robot, expressed in radians (e.g. q = rand(32,1) for the iCub)
+    % urdf_file : a string to the urdf file describing the robot
+    % t         : the current time, not relevant  (i.e. t = 0)
+    % q         : the joint position [rad] (e.g. in iCub q = rand(32,1))
 
     R = RigidBodyManipulator('icub.urdf');
     v = R.constructVisualizer();
